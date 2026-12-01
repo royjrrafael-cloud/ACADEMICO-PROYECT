@@ -1,7 +1,7 @@
 
 import requests
 
-URL = "https://academico-nine.vercel.app/"
+URL = "https://academico-proyect.onrender.com/"
 
 # =====================================
 # 1. INICIAR SESION
